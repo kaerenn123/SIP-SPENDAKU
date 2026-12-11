@@ -1,0 +1,11 @@
+{
+  "name": "ABSENSI SMPN 2 KUNINGAN",
+  "description": "Sistem Informasi Absensi dan Kinerja Guru \u0026 Tenaga Administrasi SMPN 2 Kuningan",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
